@@ -10,6 +10,10 @@
 
 [브라우저에서 실행](https://ritsu-works.github.io/autonomous-driving-decision-simulator/) · [판단 근거 살펴보기](https://github.com/ritsu-works/autonomous-driving-decision-simulator/blob/main/docs/model.md) · TypeScript / Canvas
 
+### [A357604](https://github.com/ritsu-works/a357604-lean/blob/main/README.ko.md)　수열의 증가폭은 언제 새 기록을 세울까?
+
+증가폭이 새 기록을 세우는 위치는 **1, 15, 63, 255, 511, …** 입니다. 예를 들어 `n = 15`에서는 수열의 값이 6에서 8로 오르며 증가폭이 처음으로 2가 됩니다. 기록을 세우는 위치가 소수가 아닌 양의 메르센 수 `2^j − 1`과 정확히 일치한다는 사실을 [모든 양의 정수에 대해 Lean 4로 증명했습니다](https://github.com/ritsu-works/a357604-lean/blob/main/A357604.lean#L644).
+
 ### [A338422](https://github.com/ritsu-works/a338422-lean)　꼭짓점은 몇 개일까?
 
 원주를 4등분하는 네 점에서 각각 `n`개 방향으로 선을 뻗습니다. OEIS A338422의 규칙에 따라 세면 [`n = 9`일 때 꼭짓점은 **152개**](https://github.com/ritsu-works/a338422-lean/blob/main/Example.lean)입니다. **3부터 642까지 정수 640개**에 대해 [Lean 4로 꼭짓점 개수 공식을 증명했습니다](https://github.com/ritsu-works/a338422-lean/blob/main/A338422.lean).

@@ -10,6 +10,10 @@ The car is traveling at 90 km/h with about 49.8 m to the vehicle ahead. In *High
 
 [Run the simulator](https://ritsu-works.github.io/autonomous-driving-decision-simulator/) · [See how the scores are calculated](https://github.com/ritsu-works/autonomous-driving-decision-simulator/blob/main/docs/model.md) · TypeScript / Canvas
 
+### [A357604](https://github.com/ritsu-works/a357604-lean)　When does a jump beat all earlier jumps?
+
+The first increase is 1. The next record comes at `n = 15`, when the sequence rises from 6 to 8. The first five record positions are **1, 15, 63, 255 and 511**. I [proved in Lean 4](https://github.com/ritsu-works/a357604-lean/blob/main/A357604.lean#L644) that for **every positive index**, a strict record occurs exactly when the index is a nonprime Mersenne number `2^j − 1`.
+
 ### [A338422](https://github.com/ritsu-works/a338422-lean)　How many vertices are there?
 
 Draw rays in `n` directions from each of four equally spaced points on a circle. Under the counting rules of OEIS A338422, [`n = 9` gives **152 vertices**](https://github.com/ritsu-works/a338422-lean/blob/main/Example.lean). I [proved the vertex formula in Lean 4](https://github.com/ritsu-works/a338422-lean/blob/main/A338422.lean) for **all 640 integers from 3 through 642**.
