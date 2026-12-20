@@ -1,19 +1,19 @@
-**日本語** · [한국어](https://github.com/ruumne/ruumne/blob/main/README.ko.md) · [English](https://github.com/ruumne/ruumne/blob/main/README.en.md)
+**日本語** · [한국어](https://github.com/ritsu-works/ritsu-works/blob/main/README.ko.md) · [English](https://github.com/ritsu-works/ritsu-works/blob/main/README.en.md)
 
-ルムネです。ソフトウェア工学と数学を専攻しています。気になった問いを、手元で確かめられるコードや証明にして公開しています。
+Ritsu（リツ）です。ソフトウェア工学と数学を専攻しています。気になった問いを、手元で確かめられるコードや証明にして公開しています。
 
-### [LaneLab](https://github.com/ruumne/autonomous-driving-decision-simulator)　車線を変えるか、そのまま進むか
+### [LaneLab](https://github.com/ritsu-works/autonomous-driving-decision-simulator)　車線を変えるか、そのまま進むか
 
-[![高速道路で左車線に移る自車と、水色で示した予測経路](https://raw.githubusercontent.com/ruumne/autonomous-driving-decision-simulator/main/docs/highway.webp)](https://ruumne.github.io/autonomous-driving-decision-simulator/)
+[![高速道路で左車線に移る自車と、水色で示した予測経路](https://raw.githubusercontent.com/ritsu-works/autonomous-driving-decision-simulator/main/docs/highway.webp)](https://ritsu-works.github.io/autonomous-driving-decision-simulator/)
 
 時速 90 km、前の車まで約 49.8 m。高速道路のシナリオでシードを `42` にすると、最初の判断から差が出ます。期待報酬を最大化する方策は**左へ車線変更**し、ルールベースの方策は**直進**します。
 
-[ブラウザーで試す](https://ruumne.github.io/autonomous-driving-decision-simulator/) · [判断の根拠を読む](https://github.com/ruumne/autonomous-driving-decision-simulator/blob/main/docs/model.md) · TypeScript / Canvas
+[ブラウザーで試す](https://ritsu-works.github.io/autonomous-driving-decision-simulator/) · [判断の根拠を読む](https://github.com/ritsu-works/autonomous-driving-decision-simulator/blob/main/docs/model.md) · TypeScript / Canvas
 
-### [A338422](https://github.com/ruumne/a338422-lean)　図形の頂点はいくつあるか
+### [A338422](https://github.com/ritsu-works/a338422-lean)　図形の頂点はいくつあるか
 
-円周を 4 等分する点から、それぞれ `n` 方向に線を伸ばします。OEIS A338422 の規則で数えると、[`n = 9` のときの頂点は **152 個**](https://github.com/ruumne/a338422-lean/blob/main/Example.lean)です。頂点数の公式を、**3 ≤ n ≤ 642 の全 640 通り**について [Lean 4 で証明しました](https://github.com/ruumne/a338422-lean/blob/main/A338422.lean)。
+円周を 4 等分する点から、それぞれ `n` 方向に線を伸ばします。OEIS A338422 の規則で数えると、[`n = 9` のときの頂点は **152 個**](https://github.com/ritsu-works/a338422-lean/blob/main/Example.lean)です。頂点数の公式を、**3 ≤ n ≤ 642 の全 640 通り**について [Lean 4 で証明しました](https://github.com/ritsu-works/a338422-lean/blob/main/A338422.lean)。
 
-### [IEIP_Study](https://github.com/ruumne/IEIP_Study)　「4」と答えたのに、なぜ「10」？
+### [IEIP_Study](https://github.com/ritsu-works/IEIP_Study)　「4」と答えたのに、なぜ「10」？
 
-韓国の情報処理技師の実技試験で間違えた 6 問を、C・Python・SQL で振り返りました。[12 番の浅いコピー](https://github.com/ruumne/IEIP_Study/blob/main/review/2026-04-18_Python_Shallow_Copy.md)では、`+=` で共有しているリストを伸ばすと、元のリストの各行の長さは 1、2、3、4 となり、合計は **10** です。`+` で新しいリストを作って代入すると **4** のままです。[両方を試せるコード](https://github.com/ruumne/IEIP_Study/blob/main/examples/12_shallow_copy.py)
+韓国の情報処理技師の実技試験で間違えた 6 問を、C・Python・SQL で振り返りました。[12 番の浅いコピー](https://github.com/ritsu-works/IEIP_Study/blob/main/review/2026-04-18_Python_Shallow_Copy.md)では、`+=` で共有しているリストを伸ばすと、元のリストの各行の長さは 1、2、3、4 となり、合計は **10** です。`+` で新しいリストを作って代入すると **4** のままです。[両方を試せるコード](https://github.com/ritsu-works/IEIP_Study/blob/main/examples/12_shallow_copy.py)
